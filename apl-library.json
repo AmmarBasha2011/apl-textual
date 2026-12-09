@@ -1,18 +1,19 @@
 {
-  "name": "textual",
-  "version": "1.0.0",
-  "title": "مكتبة textual للغة APL",
-  "description": "كلمات عربية للغة APL تلف textual.",
-  "entry": "textual_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "textual"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "textual"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-textual"
+ "name": "textual",
+ "version": "1.0.0",
+ "title": "مكتبة textual للغة APL",
+ "description": "كلمات عربية للغة APL تلف textual.",
+ "entry": "textual_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "textual"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "textual"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-textual",
+ "package": "textual"
 }
